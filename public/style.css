@@ -1,0 +1,1048 @@
+ * {
+     margin: 0;
+     padding: 0;
+
+     a {
+         color: black;
+         text-decoration: none;
+     }
+ }
+
+ /* header */
+ .navbar {
+     position: fixed;
+     top: 0px;
+     width: 100%;
+     border: 2px solid black;
+     background-color: azure;
+     
+
+     .head {
+         padding: 20px;
+         padding-right: 40px;
+         display: flex;
+         justify-content: space-between;
+     }
+
+     p {
+         margin-left: 20px;
+     }
+
+
+     #placeholder {
+         width: auto;
+         height: 30px;
+     }
+
+     #shoppinghub {
+         padding-top: 25px;
+         font-size: 25px;
+         color: blue;
+     }
+
+     #button {
+         color: black;
+         background-color: orange;
+
+         height: 26px;
+         width: 50px;
+     }
+ }
+
+ /* main content */
+ .content {
+
+     margin-top: 170px;
+     width: 100%;
+
+     a {
+         text-decoration: none;
+     }
+
+    }
+
+p{
+    font-size: 18px;
+    margin: 10px;
+}
+
+
+ .image {
+     display: flex;
+     justify-content:space-around;
+     margin: 50px;
+
+ }
+
+ .box {
+     border: 2px solid black;
+     border-radius: 50%;
+     height: 200px;
+     width: 200px;
+ 
+     #box1 {
+         height: 100%;
+         width: 100%;
+         background-image: url("icons/electronics.png");
+         border-radius: 50%;
+         background-size: cover;
+
+     }
+
+     #box2 {
+
+         height: 100%;
+         width: 100%;
+         background-image: url("icons/mobiles.jpeg");
+         border-radius: 50%;
+         background-size: cover;
+
+     }
+
+     #box3 {
+
+         height: 100%;
+         width: 100%;
+         border-radius: 50%;
+         background-image: url("icons/fashion.jpeg");
+         background-size: cover;
+
+     }
+
+     #box4 {
+
+         height: 100%;
+         width: 100%;
+         border-radius: 50%;
+         background-image: url("icons/tv\ &\ applicance.jpeg");
+         background-size: cover;
+
+     }
+
+     #box5 {
+
+         height: 100%;
+         width: 100%;
+         border-radius: 50%;
+         background-image: url("icons/furniture.jpeg");
+         background-size: cover;
+
+     }
+
+     #box6 {
+
+         height: 100%;
+         width: 100%;
+         border-radius: 50%;
+         background-image: url("icons/beauty.jpeg");
+         background-size: cover;
+
+     }
+ }
+ 
+
+ .text {
+     text-align: center;
+     margin-top: 10px;
+ }
+
+
+
+ .company {
+     display: flex;
+     justify-content: space-evenly;
+     margin-top: 100px;
+
+ }
+
+ .companybox {
+
+     margin: 20px;
+     border: 2px solid black;
+     border-radius: 10px;
+     height: 670px;
+     width: 280px;
+
+     background-color: aquamarine;
+ }
+
+
+ #company1 {
+     border: 2px solid black;
+     border-radius: 10px;
+     height: 200px;
+     width: 200px;
+     margin: 50px 50px 50px 40px;
+     background-image: url("icons/hp.png");
+     background-size: cover;
+ }
+
+ #company2 {
+     border: 2px solid black;
+     border-radius: 10px;
+     height: 200px;
+     width: 200px;
+     margin: 50px 50px 50px 40px;
+     
+     background-image: url("icons/lenovo.png");
+     background-size: cover;
+     background-color: white;
+ }
+
+ #company3 {
+     border: 2px solid black;
+     border-radius: 10px;
+     height: 200px;
+     width: 200px;
+     margin: 50px 50px 50px 40px;
+     background-image: url("icons/oneplus.png");
+     background-size: cover;
+ }
+
+ #company4 {
+     border: 2px solid black;
+     border-radius: 10px;
+     height: 200px;
+     width: 200px;
+     margin: 50px 50px 50px 40px;
+     background-image: url("icons/realme.png");
+     background-size: cover;
+ }
+
+ #company5 {
+     border: 2px solid black;
+     border-radius: 10px;
+     height: 200px;
+     width: 200px;
+     margin: 50px 50px 50px 40px;
+     background-image: url("icons/killer.png");
+     background-size: cover;
+ }
+
+ #company6 {
+     border: 2px solid black;
+     border-radius: 10px;
+     height: 200px;
+     width: 200px;
+     margin: 50px 50px 50px 40px;
+     background-image: url("icons/burberry.png");
+     background-size: cover;
+ }
+
+ #company7 {
+     border: 2px solid black;
+     border-radius: 10px;
+     height: 200px;
+     width: 200px;
+     margin: 50px 50px 50px 40px;
+     background-image: url("icons/lg.png");
+     background-size: cover;
+ }
+
+ #company8 {
+     border: 2px solid black;
+     border-radius: 10px;
+     height: 200px;
+     width: 200px;
+     margin: 50px 50px 50px 40px;
+     background-image: url("icons/bajaj.png");
+     background-size: cover;
+ }
+
+ #company9 {
+     border: 2px solid black;
+     border-radius: 10px;
+     height: 200px;
+     width: 200px;
+     margin: 50px 50px 50px 40px;
+     background-image: url("icons/nilkamal.png");
+     background-size: cover;
+ }
+
+ #company10 {
+     border: 2px solid black;
+     border-radius: 10px;
+     height: 200px;
+     width: 200px;
+     margin: 50px 50px 50px 40px;
+     background-image: url("icons/godrej.png");
+     background-size: cover;
+
+ }
+
+ #company11 {
+     border: 2px solid black;
+     border-radius: 10px;
+     height: 200px;
+     width: 200px;
+     margin: 50px 50px 50px 40px;
+     background-image: url("icons/nykaa.png");
+     background-size: cover;
+ }
+
+ #company12 {
+     border: 2px solid black;
+     border-radius: 10px;
+     height: 200px;
+     width: 200px;
+     margin: 50px 50px 50px 40px;
+     background-image: url("icons/mamaearth.png");
+     background-size: cover;
+ }
+
+ /* p {
+     margin: 5px;
+ } */
+
+
+ /* singup */
+ #singup {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     height: 100vh;
+     background: #f2f2f2;
+ }
+
+ .login-container {
+     background: #f6f6f6;
+     padding: 40px;
+     border-radius: 8px;
+     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+     width: 100%;
+     max-width: 360px;
+ }
+
+ .login-container .btn {
+     width: 100%;
+     padding: 12px;
+     background: #4285f4;
+     border: none;
+     border-radius: 4px;
+     color: #fff;
+     font-size: 16px;
+     cursor: pointer;
+     transition: background 0.3s ease;
+ }
+
+ .login-container .btn:hover {
+     background: #357ae8;
+ }
+
+ .login-container h3 {
+     margin-bottom: 24px;
+     text-align: center;
+     font-size: 26px;
+     color: #333;
+ }
+
+ .login-container .extra {
+     margin-top: 14px;
+     font-size: 18px;
+     text-align: center;
+ }
+
+ .login-container .extra a {
+     color: #4285f4;
+     text-decoration: none;
+ }
+
+ .login-container .extra a:hover {
+     text-decoration: underline;
+ }
+
+ .login-container .input-group {
+     margin-bottom: 20px;
+ }
+
+ .login-container input[type="text"],
+ .login-container input[type="password"] {
+     width: 100%;
+     padding: 10px 14px;
+     border: 1px solid #ccc;
+     border-radius: 4px;
+     font-size: 15px;
+ }
+
+
+ /* login */
+
+ #login {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     height: 100vh;
+     background: #f2f2f2;
+ }
+
+ .login-container {
+     background: #f6f6f6;
+     padding: 40px;
+     border-radius: 8px;
+     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+     width: 100%;
+     max-width: 360px;
+ }
+
+ .login-container .btn {
+     width: 100%;
+     padding: 12px;
+     background: #4285f4;
+     border: none;
+     border-radius: 4px;
+     color: #fff;
+     font-size: 16px;
+     cursor: pointer;
+     transition: background 0.3s ease;
+ }
+
+ .login-container .btn:hover {
+     background: #357ae8;
+ }
+
+ .login-container h3 {
+     margin-bottom: 24px;
+     text-align: center;
+     font-size: 26px;
+     color: #333;
+ }
+
+ .login-container .extra {
+     margin-top: 14px;
+     font-size: 18px;
+     text-align: center;
+ }
+
+ .login-container .extra a {
+     color: #4285f4;
+     text-decoration: none;
+ }
+
+ .login-container .extra a:hover {
+     text-decoration: underline;
+ }
+
+ .login-container .input-group {
+     margin-bottom: 20px;
+ }
+
+ .login-container input[type="text"],
+ .login-container input[type="password"] {
+     width: 100%;
+     padding: 10px 14px;
+     border: 1px solid #ccc;
+     border-radius: 4px;
+     font-size: 15px;
+ }
+
+
+ /* footer */
+
+ .footer {
+
+     background-color: rgb(45, 45, 45);
+     color: white;
+     margin: 25px;
+     padding-left: 20px;
+
+     #container {
+         display: flex;
+         justify-content: space-evenly;
+     }
+
+     h3 {
+         padding-top: 10px;
+         font-size: 15px;
+         color: #5e5a5a;
+     }
+
+     a {
+         color: white;
+         font-size: 13px;
+     }
+ }
+
+ #contact {
+     text-align: center;
+     padding-bottom: 10px;
+ }
+
+
+ /* beauty page  */
+ #beauty,
+ #electronics,
+ #fashion,
+ #home,
+ #tv,
+ #mobile {
+     h1 {
+         text-align: center;
+         margin-top: 30px;
+     }
+ }
+
+ .brand {
+     display: flex;
+     justify-content: space-evenly;
+     margin: 50px;
+
+ }
+
+ .brandbox {
+     margin: 0 px;
+     border: 2px solid black;
+     border-radius: 10px;
+     height: 200px;
+     width: 200px;
+
+ }
+
+ /* platform */
+ #platform1 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/amazon.png");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #platform2 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/myntra.png");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #platform3 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/flipkart.jpeg");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+
+ /* beauty brand */
+
+
+ #beautybrand1 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/mamaearth.png");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #beautybrand2 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/nykaa.png");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #beautybrand3 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/pears.png");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #beautybrand4 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/lotus.jpeg");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #beautybrand5 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/wildstone.jpeg");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #beautybrand6 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/ponds.png");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #beautybrand7 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/dove.jpg");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #beautybrand8 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/lakme.avif");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #beautybrand9 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/joy.png");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ /* electronics */
+ #electronicsbrand1 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/hp.png");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #electronicsbrand2 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/lenovo.png");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #electronicsbrand3 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/dell.png");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #electronicsbrand4 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/oneplus.png");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #electronicsbrand5 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/apple.png");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #electronicsbrand6 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/acer.jpg");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #electronicsbrand7 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/sony.png");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #electronicsbrand8 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/panasonic.png");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #electronicsbrand9 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/noise.jpeg");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ /* fashion */
+ #fashionbrand1 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/burberry.png");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #fashionbrand2 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/killer.png");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #fashionbrand3 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/levis.jpg");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #fashionbrand4 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/h&m.jpg");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #fashionbrand5 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/gucci.jpg");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #fashionbrand6 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/ck.jpg");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #fashionbrand7 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/allensolly.jpg");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #fashionbrand8 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/manyavar.jpg");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #fashionbrand9 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/biba.jpg");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ /* home */
+ #homebrand1 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/nilkamal.png");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #homebrand2 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/godrej.png");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #homebrand3 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/haier.jpg");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #homebrand4 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/butterfly.jpeg");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #homebrand5 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/peigon.png");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #homebrand6 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/prestige.png");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #homebrand7 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/cello.png");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #homebrand8 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/bajaj.png");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #homebrand9 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/milton.png");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ /* mobile */
+ #mobilebrand1 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/oneplus.png");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #mobilebrand2 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/realme.png");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #mobilebrand3 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/lenovo.png");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #mobilebrand4 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/motorola.jpg");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #mobilebrand5 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/oppo.jpg");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #mobilebrand6 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/samsung.jpg");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #mobilebrand7 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/vivo.jpg");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #mobilebrand8 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/mi.jpg");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #mobilebrand9 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/nothing.jpg");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ /* tv */
+ #tvbrand1 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/lg.png");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #tvbrand2 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/bajaj.png");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #tvbrand3 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/haier.jpg");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #tvbrand4 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/voltas.jpg");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #tvbrand5 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/phlips.jpg");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #tvbrand6 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/havells.jpg");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #tvbrand7 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/crompyon.jpeg");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #tvbrand8 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/bosch.png");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+ #tvbrand9 {
+     height: 100%;
+     width: 100%;
+     background-image: url("icons/luminous.png");
+     border-radius: 10px;
+     background-size: cover;
+ }
+
+
+
+
+ /* screen size */
+ @media (max-width: 768px) {
+     .head {
+         flex-direction: column;
+         align-items: flex-start;
+         margin-top: 5px;
+     }
+     .box{
+    
+         height: 50px;
+         width: 50px;
+     }
+
+     .text{
+        font-size:10px;
+     }
+
+     .content {
+         margin-top: 230px;
+     }
+
+     .company {
+         flex-direction: column;
+       
+         margin-top: 50px;
+     }
+
+
+
+     .brandbox {
+
+         height: 60px;
+         width: 60px;
+     }
+     
+
+
+ .companybox {
+
+     height: auto;
+     width: auto;
+p{
+    margin: 10px;
+}
+
+#company1,
+#company2,
+#company3,
+#company4,
+#company5,
+#company6,
+#company7,
+   #company8,
+   #company9,
+   #company10,
+   #company11,
+   #company12
+   { margin: auto;
+    margin-top: 10px;
+}
+ }
+ 
+
+  .login-container {
+     width:auto;
+     max-width: 360px;
+ }
+
+ .footer{
+    margin: 0px;
+ #container{
+    justify-content: space-around;
+    padding-left: 10px;
+ }
+ }
+
+ }
+
+
+ 

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-commerce Auth</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+    body {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+    }
+
+    .container {
+      display: flex;
+      width: 900px;
+      background: #fff;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    .left {
+      flex: 1;
+      background: url('https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da') no-repeat center/cover;
+    }
+
+    .right {
+      flex: 1;
+      padding: 40px;
+    }
+
+    .tabs {
+      display: flex;
+      margin-bottom: 20px;
+    }
+
+    .tabs button {
+      flex: 1;
+      padding: 10px;
+      border: none;
+      background: #eee;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    .tabs button.active {
+      background: #667eea;
+      color: #fff;
+    }
+
+    h2 { margin-bottom: 20px; color: #333; }
+
+    .input-box { margin-bottom: 15px; }
+
+    .input-box input {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      outline: none;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 10px;
+      background: #667eea;
+      color: #fff;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .form { display: none; }
+    .form.active { display: block; }
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="left"></div>
+    <div class="right">
+      <div class="tabs">
+        <button id="loginTab" class="active" onclick="showForm('login')">Login</button>
+        <button id="signupTab" onclick="showForm('signup')">Sign Up</button>
+      </div>
+
+      <!-- Login Form -->
+      <div id="login" class="form active">
+        <h2>Login</h2>
+        <div class="input-box">
+          <input type="email" placeholder="Email Address" required />
+        </div>
+        <div class="input-box">
+          <input type="password" placeholder="Password" required />
+        </div>
+        <button class="btn">Login</button>
+      </div>
+
+      <!-- Signup Form -->
+      <div id="signup" class="form">
+        <h2>Create Account</h2>
+        <div class="input-box">
+          <input type="text" placeholder="Full Name" required />
+        </div>
+        <div class="input-box">
+          <input type="email" placeholder="Email Address" required />
+        </div>
+        <div class="input-box">
+          <input type="password" placeholder="Password" required />
+        </div>
+        <button class="btn">Sign Up</button>
+      </div>
+    </div>
+  </div>
+
+ <script>
+  function showForm(type) {
+    document.getElementById('login').classList.remove('active');
+    document.getElementById('signup').classList.remove('active');
+    document.getElementById(type).classList.add('active');
+
+    document.getElementById('loginTab').classList.remove('active');
+    document.getElementById('signupTab').classList.remove('active');
+
+    document.getElementById(type + 'Tab').classList.add('active');
+  }
+
+  // ✅ Signup (save in localStorage)
+  document.querySelector('#signup .btn').addEventListener('click', function() {
+    const name = document.querySelector('#signup input[type="text"]').value;
+    const email = document.querySelector('#signup input[type="email"]').value;
+    const password = document.querySelector('#signup input[type="password"]').value;
+
+    if (!name || !email || !password) {
+      alert('Please fill all fields');
+      return;
+    }
+
+    // store as object
+    const user = { name, email, password };
+    localStorage.setItem('user', JSON.stringify(user));
+
+    alert('Signup successful!');
+    showForm('login');
+  });
+
+  // ✅ Login (check from localStorage)
+  document.querySelector('#login .btn').addEventListener('click', function() {
+    const email = document.querySelector('#login input[type="email"]').value;
+    const password = document.querySelector('#login input[type="password"]').value;
+
+    const user = JSON.parse(localStorage.getItem('user'));
+
+    if (!user) {
+      alert('No user found. Please sign up first.');
+      return;
+    }
+
+    if (email === user.email && password === user.password) {
+      alert('Login successful');
+      window.location.href = 'index.html';
+    } else {
+      alert('Invalid credentials');
+    }
+  });
+</script>
+</body>
+</html>

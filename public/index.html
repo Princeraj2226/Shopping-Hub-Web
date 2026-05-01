@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shoping Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="navbar">
+            <div class="head">
+                <div>
+                    <form id="searchbox">
+                        <a id="shoppinghub">Shopping Hub</a>
+                </div>
+                <div>
+                    <input id="placeholder" type="text" placeholder=" Search for Product,Brand and More">
+                    <button id="button">Search</button>
+                </div>
+                <div>
+                    <a href="#" onclick="logout()">Logout</a>
+
+                    <script>
+                        function logout() {
+                            localStorage.removeItem('user');
+                            window.location.href = 'signup.html'; // or signup page
+                        }
+                    </script>
+                    </form>
+                </div>
+            </div>
+            <p>shoppinghub.in</p>
+        </div>
+    </header>
+    <div class="content">
+        <div class="image">
+            <div class="box">
+                <a href="Electronics.html">
+                    <div id="box1"></div>
+                    <p class="text">Electronics</p>
+                </a>
+            </div>
+            <div class="box">
+                <a href="Mobiles.html">
+                    <div id="box2"></div>
+                    <p class="text">Mobiles & tablets</p>
+                </a>
+            </div>
+            <div class="box">
+                <a href="Fashion.html">
+                    <div id="box3"></div>
+                    <p class="text">Fashion</p>
+                </a>
+            </div>
+        </div>
+        <div class="image">
+            <div class="box">
+                <a href="tv.html">
+                    <div id="box4"></div>
+                    <p class="text">TV & Applicances</p>
+                </a>
+            </div>
+
+
+            <div class="box">
+                <a href="home.html">
+                    <div id="box5"></div>
+                    <p class="text">Home & Furniture</p>
+                </a>
+            </div>
+            <div class="box">
+                <a href="beauty.html">
+                    <div id="box6"></div>
+                    <p class="text">Beauty</p>
+                </a>
+            </div>
+        </div>
+
+        <div class="company">
+            <a href=" https://www.hp.com/in-en/shop" class="companybox">
+
+                <div id="company1"></div>
+                <div>
+                    <p>1.Proven reliability & durability – HP has over 50 years of experience, with devices
+                        undergoing
+                        rigorous military-grade tests for drop protection, heat, and humidity.</p>
+                    <p>2.Excellent support & easy availability – Extensive global service network, 1–3 year
+                        warranties,
+                        and convenient repairs/shipping under warranty reduce post‑purchase hassle.</p>
+                    <p>3.Wide range & great value – From budget Chromebooks to high-end Spectre/OMEN gaming rigs, HP
+                        offers options for every need and price point.</p>
+                </div>
+            </a>
+            <a href="https://www.lenovo.com/in/en" class="companybox">
+                <div id="company2"></div>
+                <div>
+                    <p>1.Exceptional build quality & durability – Many Lenovo models (especially ThinkPads and
+                        Yogas)
+                        undergo rigorous MIL‑STD testing and withstand daily wear for years.</p>
+                    <p>2.Superior keyboards & battery life – Lenovo’s keyboards are consistently praised for their
+                        feel,
+                        and battery life often lasts an entire workday.</p>
+                    <p>3.Strong service & reliability reputation – Lenovo offers solid warranty coverage, accessible
+                        service centres, and laptops are known to last 5–7+ years.</p>
+                </div>
+            </a>
+            <a href=" https://www.oneplus.in/store" class="companybox">
+                <div id="company3"></div>
+                <div>
+                    <p>1.Flagship performance & stunning display – High-end chipsets top-tier AMOLED screens with
+                        120 Hz
+                        refresh rates.</p>
+                    <p>2.Clean software experience & long updates – OxygenOS offers near-stock Android with minimal
+                        bloat, frequent major updates (4 years) and security support (6 years), plus a passionate
+                        user
+                        community.</p>
+                    <p>3.Durability & IP protection – High-end models like OnePlus 13 carry IP68/IP69 ratings and
+                        rugged
+                        build, proving resistant to dust, water jets, and everyday abuse.</p>
+                </div>
+            </a>
+        </div>
+        <div class="company">
+            <a href=" https://www.realme.com/in" class="companybox">
+
+                <div id="company4"></div>
+                <div>
+                    <p>1.Large battery + ultra‑fast charging – Many Realme models offer 5,000–7,200 mAh batteries
+                        with
+                        rapid charging tech (65 W–120 W SuperVOOC/Dart Charge), minimizing downtime.</p>
+                    <p>2.Stylish, durable design & solid build – Sleek aesthetics, modern finishes, ergonomic
+                        layouts,
+                        and robust build quality earn positive user reviews and MIL‑grade resilience.</p>
+                </div>
+
+            </a>
+            <a href=" https://www.killerjeans.com" class="companybox">
+                <div id="company5"></div>
+                <p>1.Comfort and quality – The brand emphasizes comfort without compromising on style, integrating
+                    advanced materials like LYCRA® fiber into their denim, ensuring a perfect fit and lasting
+                    comfort.
+                </p>
+                <p>2.Innovative and stylish designs – Killer offers a wide range of products, including jeans,
+                    shirts,
+                    jackets, and accessories, featuring bold washes, edgy cuts, and contemporary styles that
+                    resonate
+                    with fashion-forward individuals.</p>
+            </a>
+            <a href=" https://in.burberry.com" class="companybox">
+                <div id="company6"></div>
+                <p>1.Heritage & Innovation: Founded in 1856, Burberry revolutionized outerwear with the invention of
+                    gabardine fabric, leading to the creation of the iconic trench coat.</p>
+                <p>2.Timeless Style: Burberry offers versatile designs that seamlessly blend classic and
+                    contemporary
+                    elements, suitable for various occasions.</p>
+                <p>3.Premium Quality: Garments are crafted from high-quality materials like wool, silk, and
+                    cashmere,
+                    ensuring durability and comfort.</p>
+            </a>
+        </div>
+        <div class="company">
+            <a href="https://www.lg.com/in" class="companybox">
+                <div id="company7"></div>
+                <p>1.Cutting-Edge Innovation – LG consistently leads in technological advancements, offering
+                    AI-powered
+                    appliances like the OLEDevo and QNEDevo TVs, which feature the Alpha AI Processor Gen2 for
+                    personalized viewing experiences.</p>
+                <p>2.Smart, Sustainable Living – With the LG ThinQ platform, LG offers smart, connected devices that
+                    enhance convenience and energy efficiency, aligning with modern, eco-conscious lifestyles.</p>
+            </a>
+            <a href="https://www.bajajelectricals.com" class="companybox">
+                <div id="company8"></div>
+                <p>1.Wide Product Range: Bajaj Electronics offers a comprehensive selection of products, including
+                    home
+                    appliances, personal care items, and kitchen gadgets, catering to diverse consumer needs.</p>
+                <p>2.Energy-Efficient Solutions: The company emphasizes sustainability by providing energy-efficient
+                    products, such as BEE Star-rated ceiling fans and LED bulbs, helping consumers reduce energy
+                    consumption. </p>
+            </a>
+            <a href=" https://www.nilkamalfurniture.com " class="companybox">
+                <div id="company9"></div>
+                <p>1.Diverse Product Range: Nilkamal offers a wide variety of furniture, including chairs, tables,
+                    storage solutions, and modular beds, catering to different tastes and requirements.</p>
+                <p>2.Quality and Durability: Nilkamal emphasizes quality in its products, ensuring they are built to
+                    last and withstand everyday use, providing long-term value to customers.</p>
+            </a>
+
+        </div>
+        <div class="company">
+            <a href=" https://www.godrejinterio.com " class="companybox">
+                <div id="company10"></div>
+                <p>1.Ergonomic Design for Comfort: Godrej Interio prioritizes health and ergonomics, ensuring that
+                    each
+                    piece of furniture offers optimal comfort and support, enhancing user well-being.</p>
+                <p>2.Sustainable Manufacturing Practices: The brand is committed to sustainability, utilizing
+                    eco-friendly materials and processes, and offering recycling programs through initiatives like
+                    WECYCLE.</p>
+            </a>
+            <a href="https://www.nykaa.com" class="companybox">
+                <div id="company11"></div>
+                <p>1.Extensive Product Selection: Nykaa offers a vast range of over 1,500 brands, including both
+                    international and Indian labels, providing a comprehensive selection of beauty and wellness
+                    products
+                    .</p>
+                <p>2.Authenticity Guarantee: The platform ensures the authenticity of its products by sourcing
+                    directly
+                    from authorized distributors and brand partners, instilling confidence in customers .</p>
+            </a>
+            <a href="https://www.mamaearth.in/ " class="companybox">
+                <div id="company12"></div>
+                <p>1.Natural & Toxin-Free Formulations: Mamaearth products are crafted with natural ingredients like
+                    turmeric, aloe vera, and tea tree oil, ensuring they are free from harmful chemicals such as
+                    parabens, sulfates, and artificial fragrances .</p>
+                <p>2.Dermatologically Tested & Safe for All Skin Types: All products undergo dermatological testing,
+                    making them suitable for various skin types, including sensitive skin .</p>
+            </a>
+        </div>
+
+
+    </div>
+    <footer>
+
+        <div class="footer">
+            <div id="container">
+                <div>
+                    <h3>ABOUT</h3>
+                    <a>Contact Us <br></a>
+                    <a>About us <br></a>
+                    <a>Careers <br></a>
+                    <a>Shoping Hub Stories <br></a>
+                    <a>Press <br></a>
+                    <a>Corprate Information <br></a>
+                </div>
+                <div>
+                    <h3>HELP</h3>
+                    <a>Payments <br></a>
+                    <a>Shipping<br></a>
+                    <a>Cancellation & Return<br></a>
+                    <a>FAQ<br></a>
+                </div>
+                <div>
+                    <h3>CONSUMER POLICY</h3>
+                    <a>Cancilation & Return<br></a>
+                    <a>Terms Of Use<br></a>
+                    <a>Security<br></a>
+                    <a>Privacy<br></a>
+                </div>
+            </div>
+
+            <div id="contact">
+                <a>&#x2709; praj97086@gmail.com </a>
+                <a>&#x1F4DE; 7070268434</a>
+                <p>&#169;shoping hub copyright.</p>
+            </div>
+        </div>
+
+    </footer>
+</body>
+
+</html>
